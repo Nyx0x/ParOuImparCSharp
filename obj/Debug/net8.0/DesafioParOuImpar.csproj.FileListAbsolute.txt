@@ -1,0 +1,14 @@
+/home/nyx/C#/DesafioParOuImpar/bin/Debug/net8.0/DesafioParOuImpar
+/home/nyx/C#/DesafioParOuImpar/bin/Debug/net8.0/DesafioParOuImpar.deps.json
+/home/nyx/C#/DesafioParOuImpar/bin/Debug/net8.0/DesafioParOuImpar.runtimeconfig.json
+/home/nyx/C#/DesafioParOuImpar/bin/Debug/net8.0/DesafioParOuImpar.dll
+/home/nyx/C#/DesafioParOuImpar/bin/Debug/net8.0/DesafioParOuImpar.pdb
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/DesafioParOuImpar.GeneratedMSBuildEditorConfig.editorconfig
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/DesafioParOuImpar.AssemblyInfoInputs.cache
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/DesafioParOuImpar.AssemblyInfo.cs
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/DesafioParOuImpar.csproj.CoreCompileInputs.cache
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/DesafioParOuImpar.dll
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/refint/DesafioParOuImpar.dll
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/DesafioParOuImpar.pdb
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/DesafioParOuImpar.genruntimeconfig.cache
+/home/nyx/C#/DesafioParOuImpar/obj/Debug/net8.0/ref/DesafioParOuImpar.dll
